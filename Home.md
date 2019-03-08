@@ -1,6 +1,6 @@
 # World Around You wiki (lite)
 ## Pages
-* Page Navigation
+* [Page Navigation](https://github.com/secondavenuelearning/world-around-you/wiki/Page-Navigation)
 *  Login Page
 *  Stories Page
 
