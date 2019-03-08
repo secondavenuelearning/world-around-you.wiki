@@ -1,5 +1,6 @@
 # World Around You wiki (lite)
 ## Pages
+* Page Navigation
 *  Login Page
 *  Stories Page
 
