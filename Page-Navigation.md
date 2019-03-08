@@ -2,6 +2,8 @@
 
 Pages are built dynamically, thus they are loaded not by normally traversing the folder structure and going to different HTML pages. Instead, pages are generated using templates. 
 
+Our entry point into the web project is Server.js
+
 Server.js creates a session called "app", this var has a function like the following ran for loading templates from javascripts for each page. 
 Navigation:
 `
