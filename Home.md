@@ -1,2 +1,10 @@
 # World Around You wiki (lite)
-## [Filter Module](https://github.com/secondavenuelearning/world-around-you/wiki/Filter-Module)
+## Pages
+*  Login Page
+*  Stories Page
+
+## Modules
+* Header Module
+* [Filter Module](https://github.com/secondavenuelearning/world-around-you/wiki/Filter-Module)
+* Carousel Module
+* Story Preview Module
