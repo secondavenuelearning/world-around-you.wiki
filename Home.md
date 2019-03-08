@@ -1,2 +1,2 @@
 # World Around You wiki (lite)
-## Filter
+## [Filter Module](https://github.com/secondavenuelearning/world-around-you/wiki/Filter-Module)
