@@ -28,6 +28,8 @@ import the css for the page itself, so the page or module is styled properly.
 
 at a minumum a page needs html, in this case it imports a full html page to be used in the next line as a variable called "html" (ie the second part of the import line). Before we get to that however, It is also noted somepages  will just import a js script with the imported variable being a function. These are modules and are useful for dyanimcally building portions of a page- like a navigation bar or a image carousel. 
 
+!text at the end, declares that the imported document will be imported as just text- it will be added tot he html in the next line. 
+
 `$(document).ready(function () {`
     `$('main').html(html);`
 `});`
