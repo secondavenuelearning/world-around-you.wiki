@@ -13,3 +13,4 @@
 
 ## Features
 * [StoryViewer](https://github.com/secondavenuelearning/world-around-you/wiki/Story-Viewer)
+* [useful Helper Functions Script](https://github.com/secondavenuelearning/world-around-you/wiki/Helper-Functions)
