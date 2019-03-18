@@ -39,7 +39,7 @@ These html spans have an onclick event added to them that brings up the glossary
 > * video filepath
 > * term image filepath
 
-##setOverlayItems
+## setOverlayItems
 * word: glossary term
 * definition: definition of glossary term
 * start: start time of video clip
@@ -63,7 +63,7 @@ The onchange event updates the global variables for either written language `wri
 
 This function is used by GenerateLanguageSelects() to actually update the html of the `<select>` tags to have the passed in options. IN the case of GenerateLanguageSelects() that would be the language options like English and Tagalog, or different sign languages. 
 
-##changePage(pageNum)
+## changePage(pageNum)
 * pageNum: index of the page the user wants to go to- this will update pageIndex if a user is actually parsing a different page. If they are just changing screens within that page pageIndex will stay the same. 
 Calls proper screen changing function dependent on which direction the user is going (next/previous), greys out navigation buttons at the ends of the story, and parses data for the page the user is changing to. 
 
