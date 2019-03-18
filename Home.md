@@ -12,4 +12,4 @@
 * Story Preview Module
 
 ## Features
-* StoryViewer
+* [StoryViewer](https://github.com/secondavenuelearning/world-around-you/wiki/Story-Viewer)
