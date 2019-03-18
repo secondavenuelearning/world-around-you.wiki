@@ -21,9 +21,20 @@ The "constructor" for the story viewer. It has a few jobs that relate to preppin
 ## parsePage(page)
 * page: index of the page from the json what we want to be parsed onto the viewer. 
 
-This script runs updatePageNumbers(), whcih you cna guess what that does from the name. Then is sets the story text in viewer to that of the desired page in the json, for the currently selected written language, and does this for this pages sign language video of the desired sign language, it also sets this pages cover image, finally, it takes the text it set and run GenerateGlossaryButtons() which searches through the text and makes buttons out of that pages glossary terms. 
+This script runs updatePageNumbers(), which you can guess what that does from the name. Then is sets the story text in viewer to that of the desired page in the json, for the currently selected written language, and does this for this pages sign language video of the desired sign language, it also sets this pages cover image, finally, it takes the text it set and run GenerateGlossaryButtons() which searches through the text and makes buttons out of that pages glossary terms. 
 
 ## updatePageNumbers()
 Updates the numbers for what page is the current one on the overlay, as well as the bottom bar. Then sets the numbers for the navigation buttons based on the pageIndex (current page) and what screen a user is on (cover or not)
 
 ## GenerateGlossaryButtons()
+Takes the story data for the current page, in the currently selected language, and searches it for glossary terms from that page. If glossary terms are found they encased in a <span> tag with the class "glossary". `<span class="glossary"> term </span>` 
+
+These html spans have an onclick event added to them that brings up the glossary pop up modal, and calls a function that sets its data to that of the clicked glossary term. 
+
+> The data would be:
+> * term
+> * definition
+> * video clip start time
+> * video clip end time
+> * video filepath
+> * term image filepath
