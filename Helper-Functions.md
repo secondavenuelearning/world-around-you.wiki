@@ -2,6 +2,10 @@
 The Helper functions script is a file that holds useful functions that are used in multiple places, it can be imported and used as needed. It creates an easy to access min library of functions that can be used across multiple scripts and pages.
 
 ## How to Use
+By importing this script with the help of underscore, we have access to its functions. 
+
+`import ImageHoverSwap from 'js/Client/HelperFunctions.js';`
+
 
 # Functions
 ## ImageHoverSwap(hoverID, imageID, img, imgHover)
