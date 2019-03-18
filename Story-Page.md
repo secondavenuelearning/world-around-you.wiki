@@ -34,5 +34,54 @@ The content section will display the cover image, with an overlay of what page t
 Certain terms inside the text area will show up with a highlight- these terms are clickable and will bring up a pop up. The Glossary term pop up shows 4 things: The video clip of the sign for that term, and image of the term, the term itself, and a definition. This allows users to see exactly what sign the text corresponds with, and what it means. by clicking anywhere outside the pop up the pop up is closed. 
 
 ## Story Details Section
+### SetVideoTitle
+#### Variables
+##### titleName
+Name of the current video being viewed.
+#### Summary
+Gets a reference to the title element on the page and sets its inner html using the passed in titleName.
+
+### SetAuthorInfo
+#### Variables
+##### authorName
+Name of the author of the currently viewed video.
+##### authorImage
+String of path to the profile image of the author.
+#### Summary
+Gets a reference to the uploader DOM element, then sets the inner html to be the image and name of the author.
+
+### UpdateLikes
+#### Summary
+First checks if the user has already liked the current story, if not, allows the user to up the like count by one, and sets the like count to be one higher. This function is hooked up to an onclick function in the SetViewLikeCounts function.
+
+### SetViewLikeCounts
+#### Variables
+##### viewCount
+Gets a variable that is equal to the current amount of views the video has.
+##### likeCount
+Gets a reference to the current amount of likes the video has.
+#### Summary
+Gets a reference to the likes DOM element, and sets its value to the amount of likes. Then sets up an onClick function for the like button, so that when you click it, the number of likes updates. Then it gets a reference to the views DOM element, and sets it to the current amount of views on the story from the database.
+
+### SetDescriptionText
+#### Variables
+##### description
+Description of the story pulled from the database.
+#### Summary
+Gets a reference to the description DOM element and then sets its innerHTML to the passed in description.
+
+### GenerateGenres
+#### Variables
+##### Genres
+List of Genres passed into the function.
+#### Summary
+Loops through the passed in list of Genres, and creates div's and adds them to the inner html of the genres container.
+
+### GenerateTags
+#### Variables
+##### Tags
+List of Tags passed into the function.
+#### Summary
+Loops through the passed in list of Tags, and creates div's and adds them to the inner html of the tags container.
 
 ## More Stories Carousels
