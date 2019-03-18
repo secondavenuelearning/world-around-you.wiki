@@ -5,7 +5,7 @@ The story page also has some details under the viewer, like title, who published
 
 # Details
 ## Story Viewer
-The Story Viewer has a lot of moving pieces, described in detail on the [Story Viewer Documentation](..) page. So we will skip that here, and just go surface level user functionality not inner workings here. 
+The Story Viewer has a lot of moving pieces, described in detail on the [Story Viewer Documentation](https://github.com/secondavenuelearning/world-around-you/wiki/Story-Viewer) page. So we will skip that here, and just go surface level user functionality not inner workings here. 
 
 **All data for the viewer is grabbed from that stories .json file. **
 
