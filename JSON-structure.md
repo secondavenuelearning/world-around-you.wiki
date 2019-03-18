@@ -5,7 +5,7 @@ All story data is defined in a json file, which has two key components:
 
 The title page is always indexed as "0", and has a slighlty different structure from the rest of the pages
 
-` "image": "../../img/Malakas_Maganda/0.png",
+ "image": "../../img/Malakas_Maganda/0.png",
         "video": {
             "fsl_luzon": "../../videos/Malakas_Maganda/fsl_luzon/0.mp4",
             "fsl_visayas": "video.file",
@@ -14,4 +14,4 @@ The title page is always indexed as "0", and has a slighlty different structure 
         "text": {
             "English": "Malakas and Maganda",
             "Tagalog": "Malakas and Maganda [In Tagalog]"
-        }`
+        }
