@@ -16,7 +16,7 @@ The "constructor" for the story viewer. It has a few jobs that relate to preppin
 * generate language selects based on the json data
 * parse the first page,
 * set the viewer to its proper format for the first page
-* Apply icon swapping for mouse hover 
+* Apply icon swapping for mouse hover [done via helper function](https://github.com/secondavenuelearning/world-around-you/wiki/Helper-Functions#imagehoverswaphoverid-imageid-img-imghover)
 
 ## parsePage(page)
 * page: index of the page from the json what we want to be parsed onto the viewer. 
