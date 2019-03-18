@@ -31,7 +31,7 @@ The Story Navigation buttons are on either side of the actual viewer, they each 
 The content section will display the cover image, with an overlay of what page the user is on, and on the next page the actual story information will be shown. IN the top half oft he viewer the sing language video will play for that page of the story and the bottom displays the text of that story page in the desired written language. This text portion is hide able, clicking the icon between the video and text will toggle the story text from being visible. When hidden the video will take up the entire content area. 
 
 # Glossary Terms
-Certain terms inside the text area will show up with a highlight- these terms are clickable and will bring up a pop up. The Glossary term pop up shows 4 things: The video clip of the sign for that term, and image of the term, the term itself, and a definition. This allows users to see exactly what sign the text corresponds with, and what it means. by clikcing anywhere outside the pop up the pop up is closed. 
+Certain terms inside the text area will show up with a highlight- these terms are clickable and will bring up a pop up. The Glossary term pop up shows 4 things: The video clip of the sign for that term, and image of the term, the term itself, and a definition. This allows users to see exactly what sign the text corresponds with, and what it means. by clicking anywhere outside the pop up the pop up is closed. 
 
 ## Story Details Section
 
