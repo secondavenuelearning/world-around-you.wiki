@@ -38,3 +38,38 @@ These html spans have an onclick event added to them that brings up the glossary
 > * video clip end time
 > * video filepath
 > * term image filepath
+
+##setOverlayItems
+* word: glossary term
+* definition: definition of glossary term
+* start: start time of video clip
+* end: end time of video clip
+* video: filepath of video for the term is used in
+* image: filepath of the example image for the term
+
+Takes input fields and assigns them to the appropriate html objects so the glossary pop up displays accurate information. ### Bug Fix
+ Setting start and end times for the looping video clip is done inside a 'loadmetadata' event listener for the video object because on browsers like Internet Explorer, if it attempts to set a start time before the video is loaded errors are thrown. 
+
+## GenerateLanguageSelects()
+Gets all sign and written language options from the story data json, and fills the respective select dropdowns with these options. It also adds onclick and onchange vents to these dropdowns.
+
+The onclick event toggles hiding the select dropdown or not. 
+
+The onchange event updates the global variables for either written language `writtenLang` or sign language `signLang`, to be ste to the newly selected language. Then, it re-parses the page to update its information to use the newly selected language. 
+
+## BuildSelectOptions(select, options)
+* select: the <select> tag html object (object itself not the id/class!) that is to have options added
+* options: list of strings that defines the options to go inside the select
+
+This function is used by GenerateLanguageSelects() to actually update the html of the `<select>` tags to have the passed in options. IN the case of GenerateLanguageSelects() that would be the language options like English and Tagalog, or different sign languages. 
+
+##changePage(pageNum)
+* pageNum: index of the page the user wants to go to- this will update pageIndex if a user is actually parsing a different page. If they are just changing screens within that page pageIndex will stay the same. 
+Calls proper screen changing function dependent on which direction the user is going (next/previous), greys out navigation buttons at the ends of the story, and parses data for the page the user is changing to. 
+
+## LastScreen(pageNum) and NextScreen(pageNum)
+* pageNum: index of the page the user wants to go to- this will update pageIndex if a user is actually parsing a different page. If they are just changing screens within that page pageIndex will stay the same.
+
+Both LastScreen and NextScreen work almost the same, but in opposite directions. Both switch modes for the viewer between screens (ie cover to story or vice versa) The difference lies in on what screen the user must be on to update pageIndex. LastScreen it must be the cover (so going from cover screen back to the last page story screen), and the opposite for Next Screen (on a story screen going tot he next pages cover screen)
+> Note: Original implimentation called for more differences between these two functions, but not anymore. Could easily be redesigned to be just the changePage() function instead of making the calls to these functions. 
+
