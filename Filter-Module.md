@@ -1,8 +1,6 @@
-
-## Filter
-### Overview
+# Overview
 The Filter feature was designed to take input data from a database, as a js object, and return a culled and sorted version of the input. This returned data is dependent on the designed filters and sorting generated in the filters bar. By fault the filters bar has a filter for written language, and sign language, as well as a sorting filter.
-### Details
+# Details
 **FiltersBar(id)**
 
 Creates filter html and attaches them to the given id. After html has been the filter functionality is hooked up based on the filters generated. The functionality extends to toggling showing filter options, filtering data, and sorting data. 
