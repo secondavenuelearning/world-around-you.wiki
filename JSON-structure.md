@@ -16,6 +16,5 @@ The title page is always indexed as "0", and has a slighlty different structure 
             "English": "Malakas and Maganda",
             "Tagalog": "Malakas and Maganda [In Tagalog]"
         }
-
     }
 
