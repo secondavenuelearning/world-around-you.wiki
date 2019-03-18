@@ -4,14 +4,20 @@ The story page displays a story, and allows a user to go through each page watch
 The story page also has some details under the viewer, like title, who published the story, a description, and some metrics and links. Finally, at the bottom there are carousels for more similar stories and more stories form that author. 
 > Script: viewer.js
 
-> Entry Point: /story
+> Entry Point: WorldAroundYou.com/story
 
 # Details
 ## Story Viewer
 The Story Viewer has a lot of moving pieces, described in detail on the [Story Viewer Documentation](https://github.com/secondavenuelearning/world-around-you/wiki/Story-Viewer) page. So we will skip that here, and just go surface level user functionality not inner workings here. 
 
+### Importing story Data
 ** All data for the viewer is grabbed from that stories .json file. **
 
+viewer.js uses an xmlhttp request to parse the json file into an actual javascript object, and then that is passed into the StoryViewer itself. Later, the page url will probably have an extension to represent what story the user is in, and that will be passed into the http request. For now, the path to the json is defined by the `dataURL` variable, which is then passed into the xmlhttp.open() get request. 
+
+Passing data from the parsed json file into the StoryViewer script is done inside the get xmlhttp request objects anonymous function as the data seems to be unable to be passed outside (correct me if I am wrong). This anonymouse function is called on the http requests onreadystatechange event. `xmlhttp.onreadystatechange = function() { request code here };`
+
+### Story primer
 The flow of viewing a story is simple:
 
 `Page 1 Cover > Page 1 video and text > Page 2 Cover > Page 2 video and text > ect`
@@ -35,6 +41,15 @@ The content section will display the cover image, with an overlay of what page t
 
 ### Glossary Terms
 Certain terms inside the text area will show up with a highlight- these terms are clickable and will bring up a pop up. The Glossary term pop up shows 4 things: The video clip of the sign for that term, and image of the term, the term itself, and a definition. This allows users to see exactly what sign the text corresponds with, and what it means. by clicking anywhere outside the pop up the pop up is closed. 
+
+### Fullscreen 
+This button will make just the story viewer and its bar visible, as well as take up all the screen space. 
+
+### Language Select (Sign and Written)
+These buttons show/hide dropdowns that allow users to change what languages they are using out of the available ones for that particular story. 
+
+### Curent Page Indicator
+In the middle of the bar below the Story viewer, a number is displayed out of another, this is the current page being viewed by the user, out of the total number of pages in the story. `( current / total )`
 
 ## Story Details Section
 ### SetVideoTitle
