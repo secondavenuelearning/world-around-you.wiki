@@ -1,17 +1,5 @@
 {
-    "0":{
-        "image": "../../img/Malakas_Maganda/0.png",
-        "video": {
-            "fsl_luzon": "../../videos/Malakas_Maganda/fsl_luzon/0.mp4",
-            "fsl_visayas": "video.file",
-            "fsl_mindanao": "video.file"
-        },
-        "text": {
-            "English": "Malakas and Maganda",
-            "Tagalog": "Malakas and Maganda [In Tagalog]"
-        }
-
-    },
+  
     "1":{
         "image": "../../img/Malakas_Maganda/1.png",
         "video": {
