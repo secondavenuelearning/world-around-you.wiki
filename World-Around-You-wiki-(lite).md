@@ -1,4 +1,4 @@
-# World Around You wiki (lite)
+# Home
 ## Pages
 * [Page Navigation](https://github.com/secondavenuelearning/world-around-you/wiki/Page-Navigation)
 * [Login Page](https://github.com/secondavenuelearning/world-around-you/wiki/Login-Page)
