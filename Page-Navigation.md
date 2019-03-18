@@ -1,9 +1,11 @@
-# Page Navigation
+# Overview
 
 Pages are built dynamically, thus they are loaded not by normally traversing the folder structure and going to different HTML pages. Instead, pages are generated using templates. 
 
 Our entry point into the web project is Server.js
 
+# Details
+## Setting a page Entry point
 Server.js creates a session called "app", this var has a function like the following ran for loading templates from javascripts for each page. 
 Navigation:
 `
@@ -16,6 +18,8 @@ app.get('/URLPAGE', function(req, res){
 
 1.  `'/URLPAGE'` would result in things like `worldaround you.com/Stories`. URLPAGE is the url path to the wanted page. 
 2. `Page: 'JavascriptFileName'`, refers to the javascript file that generates th epage itself, like stories.js
+
+## Building the web page
 
 **Page Javascript**
 
