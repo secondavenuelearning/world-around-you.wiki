@@ -3,6 +3,7 @@ The story page displays a story, and allows a user to go through each page watch
 
 The story page also has some details under the viewer, like title, who published the story, a description, and some metrics and links. Finally, at the bottom there are carousels for more similar stories and more stories form that author. 
 > Script: viewer.js
+
 > Entry Point: /story
 
 # Details
