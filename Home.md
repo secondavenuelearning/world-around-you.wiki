@@ -8,7 +8,7 @@
 ## Modules
 * Header Module
 * [Filter Module](https://github.com/secondavenuelearning/world-around-you/wiki/Filter-Module)
-* Carousel Module
+* [Carousel Module](https://github.com/secondavenuelearning/world-around-you/wiki/Carousel-Module)
 * Story Preview Module
 
 ## Features
