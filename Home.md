@@ -3,7 +3,7 @@
 * [Page Navigation](https://github.com/secondavenuelearning/world-around-you/wiki/Page-Navigation)
 *  [Login Page](https://github.com/secondavenuelearning/world-around-you/wiki/Login-Page)
 *  Stories Page
-* Story Page
+* [Story Page] (https://github.com/secondavenuelearning/world-around-you/wiki/Story-Page)
 
 ## Modules
 * Header Module
