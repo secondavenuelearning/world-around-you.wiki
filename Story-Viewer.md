@@ -18,7 +18,7 @@ The "constructor" for the story viewer. It has a few jobs that relate to preppin
 * set the viewer to its proper format for the first page
 * Apply icon swapping for mouse hover 
 
-##parsePage(page)
-*page: index of the page from the json what we want to be parsed onto the viewer. 
+## parsePage(page)
+* page: index of the page from the json what we want to be parsed onto the viewer. 
 
 This script runs updatePageNumbers(), whcih you cna guess what that does from the name. Then is sets the story text in viewer to that of the desired page in the json, for the currently selected written language, and does this for this pages sign language video of the desired sign language, it also sets this pages cover image, finally, it takes the text it set and run GenerateGlossaryButtons() which searches through the text and makes buttons out of that pages glossary terms. 
