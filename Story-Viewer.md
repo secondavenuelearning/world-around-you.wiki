@@ -73,3 +73,27 @@ Calls proper screen changing function dependent on which direction the user is g
 Both LastScreen and NextScreen work almost the same, but in opposite directions. Both switch modes for the viewer between screens (ie cover to story or vice versa) The difference lies in on what screen the user must be on to update pageIndex. LastScreen it must be the cover (so going from cover screen back to the last page story screen), and the opposite for Next Screen (on a story screen going tot he next pages cover screen)
 > Note: Original implimentation called for more differences between these two functions, but not anymore. Could easily be redesigned to be just the changePage() function instead of making the calls to these functions. 
 
+## ToggleStoryText()
+Toggles the text area to be visible or not, accessible via the toggle button above the text area on a story screen.
+
+This is done by checking if the text area has the class "hideAnim", and if so removing it and removing inline styling on some elements, and if it doesnt then adding the "hideAnim" class and adding inline styling to some elements so everything fits nicely. 
+> ### Bug Fix:
+> Animations for showing/hiding the text area are done by putting a transition on width/height but doing the calculations > for what the end result should be onto a max-height/max-width. This is because on Internet Explorer, transitions do not work on css fields that utilize `calc()`. Thus the calc is one the max, and the transition normal version. 
+
+## ToggleOptions(tag)
+* tag: The id or class (using css notation) for the parent div of one of the language options buttons. 
+
+Edits inline css of the `<select>` and the `<button>` itself to show the hidden select and do minor styling. 
+
+## ToggleFullScreen()
+Gets the state of the `fullscreen` global variable, and depending on that either adds inline css to all portions of the page to only show the viewer and the viewerbar, or remove all the added inline css to revert back to normal. 
+
+> ### Bug Fix
+> When going fullscreen the page is scrolled to the top resolve issues with portions being cut off when trying to fullscreen from below the viewer as the focus of the webpage. 
+
+## greyOutNav()
+At the first screen of the first page, and the last screen of the last page in the viewer, lowers opacity and removes the page number of the respective nav button so users dont think they can interact with it. This is done by adding inline css, and removing it when necessary. 
+
+## ShowingCover()
+* Returns boolean value of if the cover is showing or not
+Helper function used to check if the current screen is a cover screen or not. While used for this, it actually only check if the img tag of the div with the visuals id has `display: none` or not.
