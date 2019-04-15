@@ -19,7 +19,7 @@ Users are given a sentence, and three videos. The sentence will have a blank spo
 
 # Details
 ## Flow Overview
-###Entry Point --INCOMPLETE
+### Entry Point --INCOMPLETE
 The worksheet is launched from a story, after the user clicks "Games" and then "Worksheet". This will launch the game at its entry point: `Worksheet.js`. This launches the different screens, title (by default), Howto, and the game. 
 
 From the Title screen users can go back to the story by clicking the back button in the top left. (White arrow with green background), play the game by hitting play (green circle icon with white triangle/arrow), or goto how to play by pressing the question mark button. 
@@ -28,6 +28,15 @@ From the Title screen users can go back to the story by clicking the back button
 If a user hits play, they will drag sign clips that would resolve the sentence properly. This is repeated until all sentences have been resolved for this game. If a user gets a match incorrect the dragged term will disappear and video will return to its holder. If a user doesnt get it right the first try, they will not get a point. At the end oft he game, the win screen in launched, which can let users go back to the title menu. 
 
 ## Title Screen
+> Script: Worksheet.js
+### Overview
+Once the title screen in launched it uses a `$(document).ready(function(){});` anonymous function to replace the header with that of the imported header for this game `PlantGame_Header.html`, the "main" block of the html with the title screen html: `PlantGame.html`, and adds in the garden as the footer from `PlantGame_Game_FlowerBed.html`. This anonymous function also hooks up the buttons (Play and How-To) which call their respective functions. 
+
+
+### intializeTitle() function
+The purpose of this function is to generate the title page again from other screens like the actual game, win, or how-to screen. 
+
+This function does pretty much everything that the `$(document).ready(function(){});` anonymous function doe, except reset the header. A this is managed by the rest of the scripts and only needs to be loaded in once. The footer is reset because it allows for clearing "bloomed" flowers that were generated while actually playing the game. 
 
 ## How-to Screen
 ## Game
