@@ -33,3 +33,34 @@ Sets up html for header as well as sets score numbers.
 Creates and fills the windows on the buses, with a switch statement for if the media type is a video, text, or nothing.
 
 ### SetupWindowConnections
+Function to setup window clicking and scoring. It adds onclicmk functions to each window, which checks if the other selected window matches the id of the first, minus the last three characters, as those are used to differentiate text and videos.
+
+### NextRound
+Resets the round data, as well as calls all the functions that set up the game, and overall sets up the main game loop.
+
+### RoundEndTransition
+Calls Animate() and AnimateMoving(), to move the buses out of the scene.
+
+### RoundStartTransition
+Calls Animate() and AnimateMoving(), to move the buses into the scene.
+
+### WinScreen
+Function to set the html of the 'main' to be the win screen scene, and resets the global variables in order to properly reset the game if it is replayed.
+
+### FitText
+Recursive function that for each window in the scene that is a text holding window, recursively reduce font size until it does not overflow the container.
+
+### HoverWindows
+Function for animating the movement of the windows for when they are clicked or hovered.
+
+### Move
+
+### Animate
+
+### AnimateMoving
+
+### ChooseRandomArrayElement
+Helper function that takes an array, and randomly returns a value from that array.
+
+### LoopVideoClip
+Takes in the id of the video being looped, the start time, and end time, then on time update checks if it is past the end time, and if so, resets its current time to the start time, and plays the video again.
