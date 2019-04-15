@@ -11,6 +11,11 @@
 * [Carousel Module](https://github.com/secondavenuelearning/world-around-you/wiki/Carousel-Module)
 * Story Preview Module
 
+## Games
+* Game entry points
+* Bus Game
+* Worksheet "Plant Game"
+
 ## Features
 * [StoryViewer](https://github.com/secondavenuelearning/world-around-you/wiki/Story-Viewer)
 * [useful Helper Functions Script](https://github.com/secondavenuelearning/world-around-you/wiki/Helper-Functions)
