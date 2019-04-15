@@ -7,7 +7,13 @@ Users are given a sentence, and three videos. The sentence will have a blank spo
 * Worksheet.js
 * Worksheet_Game.js
 
-> HTML: PlantGame.html, PlantGame_game.html, PlantGame_Game_FlowerBed.html, PlantGame_Header.html, PlantGame_Instructions.html, and PlantGame_Win.html
+> HTML: 
+* PlantGame.html
+* PlantGame_game.html
+* PlantGame_Game_FlowerBed.html
+* PlantGame_Header.html
+* PlantGame_Instructions.html
+* PlantGame_Win.html
 
 > Entry Point: <LINK GOES HERE>, using Worksheet.js
 
