@@ -32,12 +32,14 @@ If a user hits play, they will drag sign clips that would resolve the sentence p
 ### Overview
 Once the title screen in launched it uses a `$(document).ready(function(){});` anonymous function to replace the header with that of the imported header for this game `PlantGame_Header.html`, the "main" block of the html with the title screen html: `PlantGame.html`, and adds in the garden as the footer from `PlantGame_Game_FlowerBed.html`. This anonymous function also hooks up the buttons (Play and How-To) which call their respective functions. 
 
-
 ### intializeTitle() function
 The purpose of this function is to generate the title page again from other screens like the actual game, win, or how-to screen. 
 
-This function does pretty much everything that the `$(document).ready(function(){});` anonymous function doe, except reset the header. A this is managed by the rest of the scripts and only needs to be loaded in once. The footer is reset because it allows for clearing "bloomed" flowers that were generated while actually playing the game. 
+This function does pretty much everything that the `$(document).ready(function(){});` anonymous function does, except reset the header. As this is managed by the rest of the scripts and only needs to be loaded in once. The footer is reset because it allows for clearing "bloomed" flowers that were generated while actually playing the game. 
 
-## How-to Screen
+### initializeInstructions() function
+> Called by the ? icon
+This function replaces the html in <main> with that of the imported `PlantGame_Instructions.html`. It also adds an onclick function to the back button to run `initializeTitle()` as well as ensure the play button runs, 'initalizeGameScene()' which runs the game. 
+
 ## Game
 ## Win Screen
