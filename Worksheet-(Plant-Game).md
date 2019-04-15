@@ -24,7 +24,7 @@ The worksheet is launched from a story, after the user clicks "Games" and then "
 
 From the Title screen users can go back to the story by clicking the back button in the top left. (White arrow with green background), play the game by hitting play (green circle icon with white triangle/arrow), or goto how to play by pressing the question mark button. 
 
-###Gameplay loop
+### Gameplay loop
 If a user hits play, they will drag sign clips that would resolve the sentence properly. This is repeated until all sentences have been resolved for this game. If a user gets a match incorrect the dragged term will disappear and video will return to its holder. If a user doesnt get it right the first try, they will not get a point. At the end oft he game, the win screen in launched, which can let users go back to the title menu. 
 
 ## Title Screen
