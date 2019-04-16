@@ -80,7 +80,7 @@ Grabs a random positive message for the top bar and sets the top bar text to the
 
 ### Animate
 
-###WindyAnim
+### WindyAnim
 
 ### ChooseRandomArrayElement
 Helper function that takes an array, and randomly returns a value from that array.
