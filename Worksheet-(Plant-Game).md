@@ -41,6 +41,7 @@ This function does pretty much everything that the `$(document).ready(function()
 > Called by the ? icon
 
 This function replaces the html in <main> with that of the imported `PlantGame_Instructions.html`. It also adds an onclick function to the back button to run `initializeTitle()` as well as ensure the play button runs, 'initalizeGameScene()' which runs the game. 
-
+### intializeGameScreen() function
+>
 ## Game
 ## Win Screen
