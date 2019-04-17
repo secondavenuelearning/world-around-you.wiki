@@ -56,9 +56,19 @@ Function for animating the movement of the windows for when they are clicked or 
 ### Move
 This function uses the `window.requestAnimationFrame()` function to move the specified element from its start point, to the defined endpoint. This movement work only on the horizontal axis (ie affects the "Left" css attribute)
 
+This function also handles game states, as the end of a "Move" animation should signifiy a state change. (ie, vehciles move off screen > next round is loaded > vehicles move back on screen > round is ready to be played)
+
+> Note: timestamp attribute is passed in from window.requestanimationframe(), and "start" should be null- actual value set by function
+
 ### Animate
+Generic animation function, able to run an animation once or loop indefinitely. Changes the "src" attribute of the defined img element each animation frame to that of a corresponding passed in array of Image objects. 
+
+> Note: "frame" parameter should be null, set by function during runtime
 
 ### AnimateMoving
+Same as the Animate() function, but it stops only when a Move() function is completed. Should be run before Move() is called. 
+
+This function has a "finishRun" parameter with a default value, if set to true will finish its animation cycle even after Move() has completed- if not set then will end right when Move() completes.
 
 ### ChooseRandomArrayElement
 Helper function that takes an array, and randomly returns a value from that array.
