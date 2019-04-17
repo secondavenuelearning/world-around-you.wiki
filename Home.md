@@ -13,8 +13,8 @@
 
 ## Games
 * Game entry points
-* Bus Game
-* Worksheet "Plant Game"
+* [Bus Game] (https://github.com/secondavenuelearning/world-around-you/wiki/Bus-Game)
+* [Worksheet "Plant Game"] (https://github.com/secondavenuelearning/world-around-you/wiki/Drag-and-Drop)
 
 ## Features
 * [StoryViewer](https://github.com/secondavenuelearning/world-around-you/wiki/Story-Viewer)
