@@ -49,10 +49,10 @@ This function replaces the html in <main> with that of the imported `PlantGame_I
 Function to set all values to their default value, including loading animations and setting up the bird animation.
 
 ### GetImagesFromFolder
-Accepts a folder path, and from that returns an array that contains all images in that folder, used to load animations from their respective folder.
+Accepts a folder path, and from that returns an array that contains all images in that folder as Image() objects, used to load animations from their respective folder.
 
 ### MapTermsToPages
-Loops through terms list and story data, and returns the array of data and terms matched to a specific round.
+Loops through terms list and story data, and returns the array of glossary terms matched to their location (page) in the story data.
 
 ### PreLoadAnimChunk
 Gets images from an array and number of items to load, checks if they're loaded, and if they're not, load them, if they are, do nothing.
@@ -79,8 +79,14 @@ Gets array of flowers, and loops through them to enable any new flowers that the
 Grabs a random positive message for the top bar and sets the top bar text to the notification.
 
 ### Animate
+Generic animation function, able to run an animation once or loop indefinitely. Changes the "src" attribute of the defined img element each animation frame to that of a corresponding passed in array of Image objects.
+
+Note: "frame" parameter should be null, set by function during runtime
+
+This function also has a "roundLogicActive" parameter with a default value, if set to true, then at the end of the animation round transition logic will be run. If no value is given, then the function will only animate. 
 
 ### WindyAnim
+This function animates the background (wall, plants, ect) with their "windy" variant, as well as get the currently shown flowers and runs their windy animation. At the end of the run, this function recursively sets another time for the function to be run again. (The next run time is a random value between 30 seconds, and 90 seconds)
 
 ### ChooseRandomArrayElement
 Helper function that takes an array, and randomly returns a value from that array.
