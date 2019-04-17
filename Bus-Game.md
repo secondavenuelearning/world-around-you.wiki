@@ -54,6 +54,7 @@ Recursive function that for each window in the scene that is a text holding wind
 Function for animating the movement of the windows for when they are clicked or hovered.
 
 ### Move
+This function uses the `window.requestAnimationFrame()` function to move the specified element from its start point, to the defined endpoint. This movement work only on the horizontal axis (ie affects the "Left" css attribute)
 
 ### Animate
 
