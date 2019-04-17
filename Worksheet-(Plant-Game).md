@@ -19,7 +19,7 @@ Users are given a sentence, and three videos. The sentence will have a blank spo
 
 # Details
 ## Flow Overview
-### Entry Point --INCOMPLETE
+### Entry Point
 The worksheet is launched from a story, after the user clicks "Games" and then "Worksheet". This will launch the game at its entry point: `Main.js`. This launches the different screens, title (by default), Howto, and the game. 
 
 From the Title screen users can go back to the story by clicking the back button in the top left. (White arrow with green background), play the game by hitting play (green circle icon with white triangle/arrow), or goto how to play by pressing the question mark button. 
