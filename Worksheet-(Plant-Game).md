@@ -58,7 +58,9 @@ Loops through terms list and story data, and returns the array of glossary terms
 Gets images from an array and number of items to load, checks if they're loaded, and if they're not, load them, if they are, do nothing.
 
 ### LoadingFlowers
-Gets an array of flowers using jquery, the loops through it and enables any new flowers the players have gotten. If a flower is currently hidden, it loads the images of the growing animation for that flower, if its already grown, it gets replaced with the animations of the flowers being windy.
+Gets an array of flowers using jquery, the loops through it and loads the associated animations. If a flower is currently hidden, it loads the images of the growing animation for that flower, if its already grown, it gets replaced with the animations of the flowers being windy.
+
+> Note: Does loading in chunks by how many flowers a player can receive on a correct answer (aka "FlowerPower")
 
 ### NextRound
 Resets the round data, as well as calls all the functions that set up the game, and overall sets up the main game loop. It loads videos, the new sentence, and sets up the hint button with the new functions.
@@ -73,10 +75,12 @@ Gets an array of options, and selects a random one from the array. Then, if the 
 Sets up the mouse events for mousemove, mousedown, and mouseup. On mousemove, it moves the dom element with the drag id to the mouse position. On mousedown, it sets dragging equal to true, and removes the video from top holder. On mouseup, it checks if it is on the blank space, and if it is, check if it is the right word.
 
 ### UpdateFlowers
-Gets array of flowers, and loops through them to enable any new flowers that the players have gotten.
+Gets array of flowers, and loops through them to enable any new flowers that the players have gotten- and run the "growing" animation for the newly gotten flowers. 
+
+> Note: Only whole flowers are grown, so if a player has gotten 3.4 flowers from x number of questions then only 3 will be shown. 
 
 ### RunNotif
-Grabs a random positive message for the top bar and sets the top bar text to the notification.
+Given a list of possible choices (array of strings), selects one and displays it at the top notification area on the header bar.
 
 ### Animate
 Generic animation function, able to run an animation once or loop indefinitely. Changes the "src" attribute of the defined img element each animation frame to that of a corresponding passed in array of Image objects.
