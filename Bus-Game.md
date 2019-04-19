@@ -51,7 +51,7 @@ Function to set the html of the 'main' to be the win screen scene, and resets th
 Recursive function that for each window in the scene that is a text holding window, recursively reduce font size until it does not overflow the container.
 
 ### HoverWindows
-Function for animating the movement of the windows for when they are clicked or hovered.
+Function for animating the movement of the windows for when they are hovered. Uses css animations to actually work but this function sets css classes that define animation states. (ie moving up or down)
 
 ### Move
 This function uses the `window.requestAnimationFrame()` function to move the specified element from its start point, to the defined endpoint. This movement work only on the horizontal axis (ie affects the "Left" css attribute)
